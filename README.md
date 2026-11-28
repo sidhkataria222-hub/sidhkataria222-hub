@@ -1,207 +1,229 @@
-<!-- ==================== HEADER ==================== -->
+# 👋 Hey, I'm Sidh Kataria
 
 <div align="center">
 
-# Hey, I'm Sidh Kataria 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B32,100:20B486&height=200&section=header&text=SIDH%20KATARIA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20PROBLEM%20SOLVER%20%7C%20BUILDER&descAlignY=60&descSize=13" width="100%"/>
 
-### B.Tech Student | Backend Developer | Java | DSA | AI
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=1000&color=20B486&center=true&vCenter=true&width=650&lines=Backend+Developer+%7C+Java+Enthusiast;DSA+%26+Problem+Solving;Building+AI-Powered+Applications;Turning+Ideas+Into+Reality" />
 
-Building projects, solving problems, and learning by shipping.
+<br/>
 
-<p>
-  <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sidhkataria222-hub&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
-  <a href="https://github.com/sidhkataria222-hub">
-    <img src="https://img.shields.io/badge/GitHub-sidhkataria222--hub-20B486?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://linkedin.com/in/sidh-kataria-a097a0389">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:sidhkataria222@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-20B486?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+<a href="https://github.com/sidhkataria222-hub"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=20B486"/></a>
+<a href="https://linkedin.com/in/sidh-kataria-a097a0389"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=20B486"/></a>
+<a href="mailto:sidhkataria222@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=20B486"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=sidhkataria222-hub&label=PROFILE%20VIEWS&color=20B486&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=sidhkataria222-hub&label=PROFILE+VIEWS&color=20B486&style=flat-square"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🟢 `01 / WHO AM I`
 
-I'm a B.Tech student interested in backend engineering, problem-solving, and building practical software applications.
+<img align="right" width="210" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidhkataria222-hub&layout=compact&theme=transparent&hide_border=true&title_color=20B486&text_color=9AD9D8"/>
 
-- ☕ Focused on Java and backend development.
-- 🧠 Practicing Data Structures and Algorithms.
-- ⚙️ Interested in REST APIs, databases, and system design.
-- 🤖 Exploring AI applications and AI agents.
-- 🚀 Building projects that solve real-world problems.
-- 🌱 Continuously learning and improving my skills.
-- 🤝 Open to internships, collaborations, and learning opportunities.
+I'm a B.Tech student passionate about backend engineering, problem-solving, and building practical software applications.
+
+I enjoy turning ideas into working products and exploring technologies that solve real-world problems.
+
+- ☕ Java & Backend Development
+- 🧠 Data Structures and Algorithms
+- ⚙️ REST APIs and Database Management
+- 🤖 Exploring AI/ML and AI Agents
+- 🚀 Building real-world applications
+- 🌱 Continuously learning and improving
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Tech Stack
+## 🟢 `02 / TECH ARSENAL`
 
-### Programming Languages
+**Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,c,js" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js&theme=dark"/>
 </p>
 
-### Backend Development
+**Backend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
 </p>
 
-### Frontend Development
+**Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
 </p>
 
-### Databases
+**Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark"/>
 </p>
 
-### Tools & Platforms
+**Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark"/>
 </p>
 
 ---
 
-## 🎯 Current Focus
-
-- Strengthening Java and backend development.
-- Solving DSA problems on LeetCode.
-- Learning database design and optimization.
-- Building AI-powered applications.
-- Understanding system design and scalable architectures.
-
----
-
-## 🚀 Featured Projects
-
-### 🔹 JobLens
-
-A project focused on exploring and analyzing job-related information.
-
-**Focus:** APIs, data processing, and application development.
-
-### 🔹 RefillMap
-
-A campus water-refill directory designed to help students find nearby drinking-water stations and check their availability.
-
-**Focus:** Frontend development, usability, and sustainability.
-
-### 🔹 NEUROO
-
-A personal software project focused on building and experimenting with application features.
-
-**Focus:** Software development and project building.
-
-<p align="center">
-  <a href="https://github.com/sidhkataria222-hub?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-20B486?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=sidhkataria222-hub&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=20B486&text_color=9AD9D8&icon_color=20B486"
-    height="180"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidhkataria222-hub&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=20B486&text_color=9AD9D8"
-    height="180"
-    alt="Most Used Programming Languages"
-  />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=sidhkataria222-hub&theme=dark&hide_border=true&background=0D1117&ring=20B486&fire=20B486&currStreakLabel=20B486&sideLabels=9AD9D8&currStreakNum=9AD9D8&sideNums=9AD9D8&dates=9AD9D8"
-    width="75%"
-    alt="Current and Longest GitHub Contribution Streak"
-  />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=sidhkataria222-hub&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7"
-    width="100%"
-    alt="GitHub Trophies"
-  />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sidhkataria222-hub&bg_color=0D1117&color=9AD9D8&line=20B486&point=FFFFFF&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Activity Graph"
-  />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/sidhkataria222-hub/sidhkataria222-hub/output/github-contribution-grid-snake.svg"
-    width="100%"
-    alt="GitHub Contribution Snake Animation"
-  />
-</p>
-
-<p align="center">
-  <i>Automatically generated with GitHub Actions.</i>
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="mailto:sidhkataria222@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-20B486?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/sidh-kataria-a097a0389">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/sidhkataria222-hub">
-    <img src="https://img.shields.io/badge/GitHub-Follow-20B486?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+## 🟢 `03 / FEATURED PROJECTS`
 
 <div align="center">
 
-### ⚡ Keep Learning. Keep Building. Keep Improving.
+*Ideas transformed into applications.*
 
-*Building today what I want to be proud of tomorrow.*
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ JobLens
+
+A project focused on exploring and analyzing job-related information.
+
+**Focus**
+- API integration
+- Data processing
+- Application development
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ RefillMap
+
+A campus water-refill directory that helps students find nearby drinking-water stations and check their availability.
+
+**Focus**
+- Location-based discovery
+- Availability tracking
+- Interactive UI
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ NEUROO
+
+A personal software project focused on building and experimenting with application features.
+
+**Focus**
+- Software engineering
+- Application development
+- Feature experimentation
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ BLACKBOX
+
+A simulation-focused project exploring scenario modeling and decision-making.
+
+**Focus**
+- Simulation engineering
+- System modeling
+- Intelligent decision support
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/sidhkataria222-hub?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-20B486?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 🟢 `04 / CURRENT FOCUS`
+
+| Domain | What I'm working on |
+|---|---|
+| Backend | Java, Spring Boot, REST APIs |
+| DSA | Problem-solving with Java |
+| Databases | SQL, PostgreSQL, MongoDB |
+| AI/ML | AI-powered applications |
+| Engineering | System design and scalability |
+
+---
+
+## 🟢 `05 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sidhkataria222-hub&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=20B486&text_color=9AD9D8&icon_color=20B486"/>
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=sidhkataria222-hub&theme=dark&hide_border=true&background=0D1117&ring=20B486&fire=20B486&currStreakLabel=20B486&sideLabels=9AD9D8&currStreakNum=9AD9D8&sideNums=9AD9D8&dates=9AD9D8"/>
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidhkataria222-hub&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=20B486&text_color=9AD9D8"/>
+
+</div>
+
+---
+
+## 🟢 `06 / CONTRIBUTION ACTIVITY`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sidhkataria222-hub&bg_color=0D1117&color=9AD9D8&line=20B486&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🟢 `07 / ACHIEVEMENTS`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=sidhkataria222-hub&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4" width="90%"/>
+
+</div>
+
+---
+
+## 🟢 `08 / CONTRIBUTION SNAKE`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sidhkataria222-hub/sidhkataria222-hub/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
+
+*Every contribution tells a story.*
+
+</div>
+
+---
+
+## 🟢 `09 / CONNECT WITH ME`
+
+<div align="center">
+
+<a href="mailto:sidhkataria222@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-20B486?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/sidh-kataria-a097a0389">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/sidhkataria222-hub">
+<img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### ⚡ KEEP BUILDING. KEEP EVOLVING.
+
+*Code. Create. Experiment. Repeat.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:20B486,50:123B32,100:0D1117&height=110&section=footer" width="100%"/>
 
 </div>
