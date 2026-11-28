@@ -1,5 +1,67 @@
 # 👋 Hey, I'm Sidh Kataria
 
+
+### B.Tech Student | Backend Developer | Java | DSA
+
+Building things, solving problems, and turning ideas into real-world applications.
+
+I'm a technology enthusiast who enjoys understanding how systems work behind the scenes, designing scalable architectures, and developing practical software products.
+
+I believe in learning by building. I enjoy exploring backend engineering, full-stack development, databases, and system design while continuously improving my problem-solving skills.
+
+## 🚀 About Me
+
+- 🎓 B.Tech student passionate about software engineering.
+- 💻 Interested in Backend Development and Full-Stack Engineering.
+- ☕ Working with Java and strengthening my Data Structures & Algorithms.
+- 🏗️ Building real-world projects and scalable applications.
+- 🌐 Exploring Web3 and Blockchain technologies.
+- 🌱 Continuously learning new technologies and improving my development skills.
+- 🎯 Focused on becoming a better software engineer through consistent practice.
+
+## 🔥 What I'm Currently Working On
+
+- **BLACKBOX – Economy Simulation Engine:** Developing an interactive economic simulation platform focused on modeling systems, running scenarios, and analyzing outcomes.
+- **Full-Stack Development:** Exploring scalable backend architectures, APIs, databases, and modern frontend technologies.
+- **DSA & Problem Solving:** Practicing Java and solving problems on LeetCode.
+- **System Design:** Learning how to design efficient, reliable, and scalable software systems.
+
+## 🧠 Areas of Interest
+
+- Backend Engineering
+- Data Structures & Algorithms
+- System Design
+- Database Management
+- Full-Stack Development
+- Web3 & Blockchain
+- Software Architecture
+- Product Development
+
+## 💻 Tech Stack
+
+**Languages:** Java, JavaScript, TypeScript, Python
+
+**Frontend:** HTML, CSS, React, Tailwind CSS
+
+**Backend:** Spring Boot, Node.js, REST APIs
+
+**Databases:** MySQL, PostgreSQL, MongoDB
+
+**Tools:** Git, GitHub, VS Code, Postman
+
+## 🎯 My Development Philosophy
+
+- Build first, learn continuously.
+- Focus on strong fundamentals.
+- Write clean, maintainable, and scalable code.
+- Turn interesting ideas into working products.
+- Stay curious and never stop experimenting.
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on interesting projects, exploring new technologies, and connecting with developers.
+
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B32,100:20B486&height=200&section=header&text=SIDH%20KATARIA&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20PROBLEM%20SOLVER%20%7C%20BUILDER&descAlignY=60&descSize=13" width="100%"/>
@@ -219,7 +281,14 @@ A simulation-focused project exploring scenario modeling and decision-making.
 </a>
 
 <br/><br/>
+<!-- GITHUB ACTIVITY -->
+<h2 align="center">📊 GitHub Activity</h2>
 
+<div align="center">
+  <img src="./assets/activity-graph.png"
+       width="90%"
+       alt="GitHub Activity Graph"/>
+</div>
 ### ⚡ KEEP BUILDING. KEEP EVOLVING.
 
 *Code. Create. Experiment. Repeat.*
