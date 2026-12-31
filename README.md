@@ -1,141 +1,123 @@
-# 👋 Hey, I'm Sidh Kataria
 
-\<h3 align="center">Building. Learning. Shipping.\</h3>
-
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=20B486&center=true&vCenter=true&width=650&lines=Backend+Developer;Java+%7C+Spring+Boot;Full+Stack+Development;Data+Structures+%26+Algorithms;Building+Real-World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=20B486\&center=true\&vCenter=true\&width=650\&lines=Backend+Developer;Java+%7C+Spring+Boot;Full+Stack+Development;Data+Structures+%26+Algorithms;Building+Real-World+Projects)" />
-\</p>
-
-\<p align="center">
-&#x20; \<b>B.Tech Student | Backend Developer | Java | DSA\</b>
-\</p>
-
-\<p align="center">
-&#x20; Building practical software, solving problems, and turning ideas into real-world products.
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/sidhkataria222-hub](https://github.com/sidhkataria222-hub)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-sidhkataria222--hub-161B22?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-sidhkataria222--hub-161B22?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/sidh-kataria-a097a0389/](https://www.linkedin.com/in/sidh-kataria-a097a0389/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-20B486?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-20B486?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
----
-
-## 🚀 About Me
-
-- 🎓 B.Tech student passionate about software development.
-- ☕ Focused on Java and Backend Development.
-- 🧠 Practicing Data Structures and Algorithms.
-- ⚙️ Interested in building scalable backend systems and APIs.
-- 🌐 Exploring Full-Stack Development.
-- 🚀 Building practical projects and learning by shipping.
-
----
-
-## 🛠️ Tech Stack
 
 \<div align="center">
 
-### 💻 Languages
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E3D,100:20B486&height=190&section=header&text=SIDH%20KATARIA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20BEYOND%20THE%20ORDINARY&descSize=13&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:164E3D,100:20B486\&height=190\&section=header\&text=SIDH%20KATARIA\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=BUILDING%20BEYOND%20THE%20ORDINARY\&descSize=13\&descAlignY=58\&animation=fadeIn)" width="100%" />
 
-\<img src="[https://skillicons.dev/icons?i=java,js,ts&theme=dark](https://skillicons.dev/icons?i=java,js,ts\&theme=dark)" />
+\<a href="[https://github.com/sidhkataria222-hub](https://github.com/sidhkataria222-hub)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=20B486&center=true&vCenter=true&width=650&lines=Backend+Developer;Java+%7C+Spring+Boot;Full+Stack+Development;Data+Structures+%26+Algorithms;Learn.+Build.+Improve.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=20B486\&center=true\&vCenter=true\&width=650\&lines=Backend+Developer;Java+%7C+Spring+Boot;Full+Stack+Development;Data+Structures+%26+Algorithms;Learn.+Build.+Improve.+Repeat)." alt="Typing SVG" /> \</a>
 
-### ⚙️ Backend Development
+**B.Tech Student | Backend Developer | Java | DSA**
 
-\<img src="[https://skillicons.dev/icons?i=spring&theme=dark](https://skillicons.dev/icons?i=spring\&theme=dark)" />
+\
 
-### 🎨 Frontend Development
-
-\<img src="[https://skillicons.dev/icons?i=react,html,css&theme=dark](https://skillicons.dev/icons?i=react,html,css\&theme=dark)" />
-
-### 🗄️ Database
-
-\<img src="[https://skillicons.dev/icons?i=postgres&theme=dark](https://skillicons.dev/icons?i=postgres\&theme=dark)" />
-
-### 🔧 Tools & Platforms
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
-
-### 🧠 Core Computer Science
-
-**Data Structures & Algorithms | OOP | DBMS | Problem Solving**
 
 \</div>
 
 ---
 
-## 🚀 Featured Projects
+## `01` / ABOUT ME
 
-### 01. BLACKBOX — Economy Engine
+```bash
+┌──(sidh㉿github)-[~]
+└─$ whoami
 
-**Economic Simulation & Decision Intelligence**
+    Developer focused on building real-world software.
+    Exploring backend systems, full-stack development
+    and problem solving through Java and DSA.
 
-An economy-focused simulation project exploring economic systems, decision-making, and the impact of different variables.
+└─$ current_mindset
 
-🔗 [View Repository](https://github.com/sidhkataria222-hub/BlackBox-economy-engine)
+    Learn → Build → Debug → Improve → Repeat
+```
 
-### 02. JOBLENS
+- 🎓 B.Tech student
+- 💻 Focused on Java and backend development
+- 🧩 Practising Data Structures & Algorithms
+- 🚀 Building projects that solve practical problems
+- 🌱 Always learning and experimenting with new ideas
 
-**Job Discovery & Career-Focused Platform**
+## `02` / TECH STACK
 
-A project focused on helping users explore job opportunities and build a structured job discovery experience.
+\<div align="center">
 
-🔗 [View Repository](https://github.com/sidhkataria222-hub/JOBLENS)
+### Languages
 
----
+\<img src="[https://skillicons.dev/icons?i=java,js,ts,html,css](https://skillicons.dev/icons?i=java,js,ts,html,css)" />
 
-## 💻 LeetCode & Problem Solving
+### Backend & Database
 
-\<p align="center">
-&#x20; \<a href="[https://leetcode.com/](https://leetcode.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<img src="[https://skillicons.dev/icons?i=spring,nodejs,postgres,mysql](https://skillicons.dev/icons?i=spring,nodejs,postgres,mysql)" />
 
-**Focused on:** Arrays | Strings | Sliding Window | Binary Search | Greedy | Trees | Dynamic Programming
+### Frontend & Tools
 
----
+\<img src="[https://skillicons.dev/icons?i=react,tailwind,git,github,vscode,postman](https://skillicons.dev/icons?i=react,tailwind,git,github,vscode,postman)" />
 
-## 📊 GitHub Analytics
+\</div>
 
-### 🔥 Statistics & Streak
+## `03` / FEATURED PROJECTS
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=sidhkataria222-hub&show_icons=true&hide_border=true&bg_color=0D1117&title_color=20B486&icon_color=9AD9D8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sidhkataria222-hub\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=20B486\&icon_color=9AD9D8\&text_color=C9D1D9\&rank_icon=github)" />   \<img height="180" src="[https://streak-stats.demolab.com?user=sidhkataria222-hub&theme=dark&hide_border=true&background=0D1117&ring=20B486&fire=20B486&currStreakLabel=9AD9D8](https://streak-stats.demolab.com?user=sidhkataria222-hub\&theme=dark\&hide_border=true\&background=0D1117\&ring=20B486\&fire=20B486\&currStreakLabel=9AD9D8)" /> \</p>
+\<div align="center">
 
-### 💻 Most Used Languages
+\<a href="[https://github.com/sidhkataria222-hub/BlackBox-economy-engine](https://github.com/sidhkataria222-hub/BlackBox-economy-engine)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=sidhkataria222-hub&repo=BlackBox-economy-engine&theme=dark&hide_border=true&bg_color=0D1117&title_color=20B486&icon_color=9AD9D8](https://github-readme-stats.vercel.app/api/pin/?username=sidhkataria222-hub\&repo=BlackBox-economy-engine\&theme=dark\&hide_border=true\&bg_color=0D1117\&title_color=20B486\&icon_color=9AD9D8)" /> \</a>
 
-\<p align="center">   \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sidhkataria222-hub&layout=compact&hide_border=true&bg_color=0D1117&title_color=20B486&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=sidhkataria222-hub\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=20B486\&text_color=C9D1D9)" /> \</p>
+\<a href="[https://github.com/sidhkataria222-hub/JOBLENS](https://github.com/sidhkataria222-hub/JOBLENS)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=sidhkataria222-hub&repo=JOBLENS&theme=dark&hide_border=true&bg_color=0D1117&title_color=20B486&icon_color=9AD9D8](https://github-readme-stats.vercel.app/api/pin/?username=sidhkataria222-hub\&repo=JOBLENS\&theme=dark\&hide_border=true\&bg_color=0D1117\&title_color=20B486\&icon_color=9AD9D8)" /> \</a>
 
-### 📈 Contribution Activity
+\</div>
 
-\<p align="center">   \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=sidhkataria222-hub&bg_color=0D1117&color=9AD9D8&line=20B486&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sidhkataria222-hub\&bg_color=0D1117\&color=9AD9D8\&line=20B486\&point=FFFFFF\&area=true\&hide_border=true)" /> \</p>
+\<details>
+\<summary>\<b>🔍 Explore my development focus\</b>\</summary>
 
----
+- **BLACKBOX:** An economy-engine project focused on simulation and system-level thinking.
+- **JOBLENS:** A job discovery and exploration project.
 
-## 🏆 GitHub Trophies
+\</details>
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=sidhkataria222-hub&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=sidhkataria222-hub\&theme=onestar\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)" /> \</p>
+## `04` / GITHUB ANALYTICS
 
----
+\<div align="center">
 
-## 🐍 Contribution Snake
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sidhkataria222-hub&show_icons=true&hide_border=true&bg_color=0D1117&title_color=20B486&icon_color=9AD9D8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sidhkataria222-hub\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=20B486\&icon_color=9AD9D8\&text_color=C9D1D9\&rank_icon=github)" />
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/sidhkataria222-hub/sidhkataria222-hub/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/sidhkataria222-hub/sidhkataria222-hub/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" /> \</p>
+\<img height="165" src="[https://streak-stats.demolab.com?user=sidhkataria222-hub&theme=dark&hide_border=true&background=0D1117&ring=20B486&fire=20B486&currStreakLabel=9AD9D8](https://streak-stats.demolab.com?user=sidhkataria222-hub\&theme=dark\&hide_border=true\&background=0D1117\&ring=20B486\&fire=20B486\&currStreakLabel=9AD9D8)" />
 
-\<p align="center">   \<i>Every contribution counts. Keep building!\</i> \</p>
+\<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sidhkataria222-hub&layout=compact&hide_border=true&bg_color=0D1117&title_color=20B486&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=sidhkataria222-hub\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=20B486\&text_color=C9D1D9)" />
 
----
+\</div>
 
-## 🤝 Let's Connect
+## `05` / CONTRIBUTION ACTIVITY
 
-\<p align="center">   \<a href="[https://github.com/sidhkataria222-hub](https://github.com/sidhkataria222-hub)">     \<img src="[https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sidh-kataria-a097a0389/](https://www.linkedin.com/in/sidh-kataria-a097a0389/)">     \<img src="[https://img.shields.io/badge/LinkedIn-20B486?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-20B486?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+\<div align="center">
 
-\<p align="center">   \<i>Code. Create. Improve. Repeat.\</i> \</p>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sidhkataria222-hub&bg_color=0D1117&color=9AD9D8&line=20B486&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sidhkataria222-hub\&bg_color=0D1117\&color=9AD9D8\&line=20B486\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:20B486,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:20B486,100:0D1117\&height=100\&section=footer)" />
-\</p>
+\</div>
+
+## `06` / TROPHY WALL
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=sidhkataria222-hub&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=sidhkataria222-hub\&theme=onestar\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)" width="100%" />
+
+\</div>
+
+## `07` / CONTRIBUTION SNAKE
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/sidhkataria222-hub/sidhkataria222-hub/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/sidhkataria222-hub/sidhkataria222-hub/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" width="100%" />
+
+\</div>
+
+## `08` / CONNECT WITH ME
+
+\<div align="center">
+
+\<a href="[https://github.com/sidhkataria222-hub](https://github.com/sidhkataria222-hub)">   \<img src="[https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=20B486](https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge\&logo=github\&logoColor=20B486)" /> \</a> \<a href="[https://www.linkedin.com/in/sidh-kataria-a097a0389/](https://www.linkedin.com/in/sidh-kataria-a097a0389/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=20B486](https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=20B486)" /> \</a>
+
+\<br/>
+
+**Open to learning, building and collaborating.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:20B486,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:20B486,100:0D1117\&height=100\&section=footer)" width="100%" />
+
+\</div>
